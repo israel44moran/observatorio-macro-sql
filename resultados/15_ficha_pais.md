@@ -49,7 +49,7 @@ ORDER BY c.columna;
 | --- | --- | --- | --- | --- |
 | Emisiones CO₂ per cápita | toneladas | 2024 | 3.64 | -10.2 % |
 | Tasa de desempleo | % de la PEA | 2025 | 2.67 | -38.0 % |
-| Deuda externa | USD corrientes | 2024 | 591.26 bn | 9.9 % |
+| Deuda externa | USD corrientes | 2025 | 645.04 bn | 19.9 % |
 | Exportaciones | USD corrientes | 2025 | 726.56 bn | 75.3 % |
 | Gasto público en educación | % del PIB | 2022 | 4.06 | -19.6 % |
 | Gasto en salud | % del PIB | 2023 | 5.5 | -0.4 % |

@@ -40,7 +40,7 @@ ORDER BY decada;
 | periodo | n_anios | correlacion_phillips | inflacion_prom | desempleo_prom | interpretacion |
 | --- | --- | --- | --- | --- | --- |
 | 1990.0s | 9 | 0.697 | 19.71 | 4.15 | Phillips invertida |
-| 2000.0s | 10 | -0.417 | 5.21 | 3.57 | Phillips clasica |
+| 2000.0s | 10 | -0.417 | 5.21 | 3.56 | Phillips clasica |
 | 2010.0s | 10 | -0.336 | 3.96 | 4.34 | Phillips clasica |
 | 2020.0s | 6 | -0.135 | 5.17 | 3.31 | Sin relacion clara |
 

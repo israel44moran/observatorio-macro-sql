@@ -53,11 +53,11 @@ ORDER BY anio DESC;
 | 2022 | 0.756 | 11.42 | 10.66 | Mejora fuerte del bienestar |
 | 2021 | 0.67 | 17.44 | 16.77 | Mejora fuerte del bienestar |
 | 2020 | 0.824 | -14.04 | -14.86 | Retroceso real |
-| 2019 | 0.955 | 3.81 | 2.86 | Mejora marginal |
+| 2019 | 0.955 | 3.81 | 2.85 | Mejora marginal |
 | 2018 | 0.951 | 5.51 | 4.56 | Mejora fuerte del bienestar |
 | 2017 | 0.94 | 7.06 | 6.12 | Mejora fuerte del bienestar |
 | 2016 | 0.974 | -8.33 | -9.3 | Retroceso real |
-| 2015 | 1.075 | -11.08 | -12.16 | Retroceso real |
+| 2015 | 1.075 | -11.08 | -12.15 | Retroceso real |
 | 2014 | 1.217 | 2.79 | 1.57 | Mejora marginal |
 | 2013 | 1.306 | 5.76 | 4.45 | Mejora fuerte del bienestar |
 | 2012 | 1.366 | 2.12 | 0.75 | Mejora marginal |

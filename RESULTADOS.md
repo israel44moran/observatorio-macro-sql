@@ -199,7 +199,7 @@ ORDER BY decada;
 | periodo | n_anios | correlacion_phillips | inflacion_prom | desempleo_prom | interpretacion |
 | --- | --- | --- | --- | --- | --- |
 | 1990.0s | 9 | 0.697 | 19.71 | 4.15 | Phillips invertida |
-| 2000.0s | 10 | -0.417 | 5.21 | 3.57 | Phillips clasica |
+| 2000.0s | 10 | -0.417 | 5.21 | 3.56 | Phillips clasica |
 | 2010.0s | 10 | -0.336 | 3.96 | 4.34 | Phillips clasica |
 | 2020.0s | 6 | -0.135 | 5.17 | 3.31 | Sin relacion clara |
 
@@ -400,7 +400,7 @@ ORDER BY decada NULLS LAST;
 | 1970.0s | 6.43 | 14.68 | — | 0.53 | 0.871 | 65.6 | 10 |
 | 1980.0s | 2.21 | 69.05 | — | 2.39 | 1.326 | 81.2 | 10 |
 | 1990.0s | 3.65 | 20.41 | 4.15 | 8.54 | 0.918 | 97.1 | 10 |
-| 2000.0s | 1.27 | 5.21 | 3.57 | 23.96 | 0.938 | 112 | 10 |
+| 2000.0s | 1.27 | 5.21 | 3.56 | 23.96 | 0.938 | 112 | 10 |
 | 2010.0s | 2.33 | 3.96 | 4.34 | 32.83 | 0.959 | 125.8 | 10 |
 | 2020.0s | 1.07 | 5.17 | 3.31 | 37.88 | 0.976 | 131.9 | 6 |
 | — | 3.49 | 18.05 | 3.89 | 16.25 | 0.968 | 131.9 | 66 |
@@ -462,11 +462,11 @@ ORDER BY anio DESC;
 | 2022 | 0.756 | 11.42 | 10.66 | Mejora fuerte del bienestar |
 | 2021 | 0.67 | 17.44 | 16.77 | Mejora fuerte del bienestar |
 | 2020 | 0.824 | -14.04 | -14.86 | Retroceso real |
-| 2019 | 0.955 | 3.81 | 2.86 | Mejora marginal |
+| 2019 | 0.955 | 3.81 | 2.85 | Mejora marginal |
 | 2018 | 0.951 | 5.51 | 4.56 | Mejora fuerte del bienestar |
 | 2017 | 0.94 | 7.06 | 6.12 | Mejora fuerte del bienestar |
 | 2016 | 0.974 | -8.33 | -9.3 | Retroceso real |
-| 2015 | 1.075 | -11.08 | -12.16 | Retroceso real |
+| 2015 | 1.075 | -11.08 | -12.15 | Retroceso real |
 | 2014 | 1.217 | 2.79 | 1.57 | Mejora marginal |
 | 2013 | 1.306 | 5.76 | 4.45 | Mejora fuerte del bienestar |
 | 2012 | 1.366 | 2.12 | 0.75 | Mejora marginal |
@@ -602,7 +602,7 @@ LIMIT 12;
 | 2016 | 1.77 | 2.82 | 3.85 | 38.9 | 51 | 1 | Excelente |
 | 2015 | 2.7 | 2.72 | 4.31 | 36.3 | 51 | 1 | Excelente |
 | 2023 | 3.11 | 5.53 | 2.77 | 30.7 | 54 | 1 | Excelente |
-| 2018 | 1.97 | 4.9 | 3.28 | 37.9 | 56 | 1 | Excelente |
+| 2018 | 1.97 | 4.9 | 3.27 | 37.9 | 56 | 1 | Excelente |
 | 2021 | 6.05 | 5.69 | 4.02 | 35.6 | 57 | 1 | Excelente |
 | 2000 | 5.03 | 9.49 | 2.65 | 18.4 | 59 | 2 | Bueno |
 | 2007 | 2.08 | 3.97 | 3.63 | 31 | 59 | 2 | Bueno |
@@ -656,14 +656,14 @@ ORDER BY completitud_pct DESC, anio_inicio;
 
 | nombre | unidad | anio_inicio | anio_fin | rango | observaciones | completitud | diagnostico |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Inflación | % anual | 1960 | 2025 | 66 anios | 66 | 100.0 % | OK |
-| PIB per cápita | USD corrientes | 1960 | 2025 | 66 anios | 66 | 100.0 % | OK |
 | PIB nominal | USD corrientes | 1960 | 2025 | 66 anios | 66 | 100.0 % | OK |
 | Exportaciones | USD corrientes | 1960 | 2025 | 66 anios | 66 | 100.0 % | OK |
 | Importaciones | USD corrientes | 1960 | 2025 | 66 anios | 66 | 100.0 % | OK |
 | Población | habitantes | 1960 | 2025 | 66 anios | 66 | 100.0 % | OK |
+| Inflación | % anual | 1960 | 2025 | 66 anios | 66 | 100.0 % | OK |
+| PIB per cápita | USD corrientes | 1960 | 2025 | 66 anios | 66 | 100.0 % | OK |
 | Crecimiento del PIB | % anual | 1961 | 2025 | 65 anios | 65 | 100.0 % | OK |
-| Deuda externa | USD corrientes | 1970 | 2024 | 55 anios | 55 | 100.0 % | OK |
+| Deuda externa | USD corrientes | 1970 | 2025 | 56 anios | 56 | 100.0 % | OK |
 | Emisiones CO₂ per cápita | toneladas | 1970 | 2024 | 55 anios | 55 | 100.0 % | OK |
 | Inversión extranjera directa | USD corrientes | 1970 | 2025 | 56 anios | 56 | 100.0 % | OK |
 | Tasa de desempleo | % de la PEA | 1991 | 2025 | 35 anios | 35 | 100.0 % | OK |
@@ -707,16 +707,17 @@ WHERE anio >= 1990
 ORDER BY anio DESC;
 ```
 
-**Resultado** — 35 filas (mostrando primeras 15):
+**Resultado** — 36 filas (mostrando primeras 15):
 
 | anio | deuda_bn | ied_anual_bn | ied_acumulada_bn | ratio_deuda_ied_anual | ratio_deuda_ied_acumulada |
 | --- | --- | --- | --- | --- | --- |
-| 2024 | 591.3 | 45.5 | 865.2 | 13 | 0.68 |
-| 2023 | 596 | 30.7 | 819.7 | 19.4 | 0.73 |
-| 2022 | 585.9 | 39.2 | 789 | 14.9 | 0.74 |
-| 2021 | 601.5 | 35.6 | 749.8 | 16.9 | 0.8 |
-| 2020 | 616.7 | 31.6 | 714.1 | 19.5 | 0.86 |
-| 2019 | 617.4 | 30.1 | 682.5 | 20.5 | 0.9 |
+| 2025 | 645 | 44.6 | 909.8 | 14.5 | 0.71 |
+| 2024 | 597.8 | 45.5 | 865.2 | 13.1 | 0.69 |
+| 2023 | 598.2 | 30.7 | 819.7 | 19.5 | 0.73 |
+| 2022 | 588 | 39.2 | 789 | 15 | 0.75 |
+| 2021 | 601.2 | 35.6 | 749.8 | 16.9 | 0.8 |
+| 2020 | 616.4 | 31.6 | 714.1 | 19.5 | 0.86 |
+| 2019 | 617.2 | 30.1 | 682.5 | 20.5 | 0.9 |
 | 2018 | 602 | 37.9 | 652.4 | 15.9 | 0.92 |
 | 2017 | 578.6 | 33.2 | 614.5 | 17.4 | 0.94 |
 | 2016 | 544.8 | 38.9 | 581.4 | 14 | 0.94 |
@@ -725,7 +726,6 @@ ORDER BY anio DESC;
 | 2013 | 504.1 | 50.9 | 477.8 | 9.9 | 1.06 |
 | 2012 | 433 | 18.2 | 426.8 | 23.7 | 1.01 |
 | 2011 | 351.7 | 23.9 | 408.6 | 14.7 | 0.86 |
-| 2010 | 312.3 | 30.5 | 384.7 | 10.2 | 0.81 |
 
 ---
 
@@ -834,7 +834,7 @@ ORDER BY c.columna;
 | --- | --- | --- | --- | --- |
 | Emisiones CO₂ per cápita | toneladas | 2024 | 3.64 | -10.2 % |
 | Tasa de desempleo | % de la PEA | 2025 | 2.67 | -38.0 % |
-| Deuda externa | USD corrientes | 2024 | 591.26 bn | 9.9 % |
+| Deuda externa | USD corrientes | 2025 | 645.04 bn | 19.9 % |
 | Exportaciones | USD corrientes | 2025 | 726.56 bn | 75.3 % |
 | Gasto público en educación | % del PIB | 2022 | 4.06 | -19.6 % |
 | Gasto en salud | % del PIB | 2023 | 5.5 | -0.4 % |
